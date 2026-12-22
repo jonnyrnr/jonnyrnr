@@ -17,8 +17,7 @@ flowchart LR
   B((body)) -- HRV / EEG --> M[BioSync MIDI]
   M -- MIDI --> D[LiveFlow DAW]
   P[(Android + Termux)] --> N[NeuroSpirit cyberdeck] --> M
-  G[Gemini] --> D & O[AV rental / Omni]
-  O --> F[Field work: AV install & repair]
+  G[Gemini] --> D & O[Omni: AV rental + field work]
 ```
 
 ## 🧰 Stack
